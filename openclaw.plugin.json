@@ -1,0 +1,11 @@
+{
+  "id": "wegent-openclaw",
+  "channels": [
+    "wegent-openclaw"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
